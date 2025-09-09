@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pagamento via Pix</title>
+  <style>
+    body {
+      display: flex;
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+    }
+    button {
+      background-color: #00a859;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #007a44;
+    }
+  </style>
+</head>
+<body>
+  <button onclick="copiarPix()">📋 Copiar chave Pix</button>
+
+  <script>
+    function copiarPix() {
+      navigator.clipboard.writeText("00020101021126360014br.gov.bcb.pix0114+55319888650625204000053039865802BR5910ERIK SILVA6013PEDRO LEOPOLD62070503***63043134");
+      alert("Chave Pix copiada com sucesso ✅");
+    }
+  </script>
+</body>
+</html>
